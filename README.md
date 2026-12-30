@@ -1,4 +1,4 @@
-# Verilog-Coding-
+# Verilog-Coding with FPGA
 Welcome to my Verilog learning repository! This repo contains basic to intermediate Verilog codes I learned and tested using the Basys 3 FPGA development board.
 
 ## 🔧 Tools Used
