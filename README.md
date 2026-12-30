@@ -5,7 +5,7 @@ Welcome to my Verilog learning repository! This repo contains basic to intermedi
 
 - **Vivado Design Suite** (WebPACK edition – Free)
 - **Basys 3 Board** (Xilinx Artix-7 FPGA)
-- **Nexus A7-100T Board
+-   Nexus A7-100T Board
 
 ## 📁 Repository Structure
 
